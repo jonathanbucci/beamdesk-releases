@@ -8,8 +8,8 @@ drafting and paperwork for theatre, dance, film, and studio designers.
 **[Get the latest release](../../releases/latest)** — installers for Windows,
 macOS, and Linux.
 
-BeamDesk requires a **license code** to activate. Don't have one yet? Contact the
-BeamDesk team.
+BeamDesk requires a **license code** to activate. Don't have one yet? Email
+**beamdesk@jbp.design**.
 
 ## Choose your installer
 
@@ -23,12 +23,24 @@ BeamDesk team.
 
 Alpha builds are **not yet code-signed**, so your OS may warn you the first time:
 
-- **macOS:** open the `.dmg`, drag BeamDesk to Applications. If the first launch is
-  blocked, **right-click the app → Open**, then confirm. You only need to do this once.
+- **macOS:** open the `.dmg` and drag BeamDesk to Applications. If the first launch
+  is blocked, open **System Settings → Privacy & Security**, scroll to the message
+  about BeamDesk, and click **Open Anyway** — then confirm. You only need to do this
+  once. (The older *right-click → Open* trick no longer bypasses Gatekeeper on
+  macOS 15 Sequoia and later.) If macOS instead reports the app is
+  *"damaged and can't be opened,"* the download's quarantine flag needs clearing —
+  open **Terminal** and run this once, then reopen the app:
+
+  ```
+  xattr -dr com.apple.quarantine /Applications/BeamDesk.app
+  ```
+
 - **Windows:** if SmartScreen shows *"Windows protected your PC,"* click
   **More info → Run anyway.**
 
 ---
 
 This repository hosts **release binaries only** — BeamDesk's source code is private.
-© BeamDesk contributors.
+Questions? Email **beamdesk@jbp.design**.
+
+© 2026 Jonathan Bucci Productions, LLC.
