@@ -3,6 +3,16 @@
 Public installer downloads for **BeamDesk** — fast, approachable lighting plot
 drafting and paperwork for theatre, dance, film, and studio designers.
 
+## Screenshots
+
+![A finished BeamDesk light plot exported to PDF — a plan of the stage with hung lighting positions, a fixture schedule, and a trim table](assets/screenshot-light-plot-pdf.png)
+
+*A finished light plot, exported to PDF. The production shown is fictional.*
+
+![The BeamDesk drawing window — a dark-themed light plot in progress, with the fixture catalog on the left and the layer manager on the right](assets/screenshot-drawing-window.png)
+
+*Drafting a plot in the BeamDesk drawing window. The production shown is fictional.*
+
 ## Download
 
 **[Get the latest release](../../releases/latest)** — installers for Windows,
